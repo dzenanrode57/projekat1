@@ -1,0 +1,393 @@
+/* Osnovne postavke i paleta */
+* {
+  box-sizing: border-box;
+}
+
+:root {
+  --papir: #FAFBFD;
+  --tinta: #001F3F;
+  --akcent: #DAA520;
+  --naglasak: #765600;
+  --linija: #B8C6D5;
+  --podloga: #EAF0F7;
+  --bijela: #fff;
+}
+
+body {
+  margin: auto;
+  width: 90%;
+  max-width: 1180px;
+  min-height: 100vh;
+  display: grid;
+  color: var(--tinta);
+  background: var(--papir);
+  font-family: Arial, sans-serif;
+  font-size: 1.075rem;
+  line-height: 1.55;
+  overflow-wrap: anywhere;
+}
+
+a {
+  color: inherit;
+  text-underline-offset: 0.25rem;
+}
+
+a:hover, a:focus, summary:hover, summary:focus {
+  color: var(--naglasak);
+}
+
+:focus {
+  outline: 3px solid var(--naglasak);
+  outline-offset: 3px;
+}
+
+img {
+  display: block;
+  width: 100%;
+}
+
+main, .par > *, .uvod > * {
+  min-width: 0;
+}
+
+main {
+  display: flex;
+  gap: 3rem;
+  flex-direction: column;
+  padding: 2rem 0;
+}
+
+h1, h2 {
+  margin: 0 0 1.4rem;
+  line-height: 1;
+  letter-spacing: -0.05em;
+}
+
+h1 {
+  font-size: 4rem;
+}
+
+h2 {
+  font-size: 2rem;
+}
+
+h1 span, .logo span {
+  color: var(--akcent);
+}
+
+p {
+  max-width: 62ch;
+  margin: 0 0 1.2rem;
+}
+
+/* Navigacija i podnožje */
+header, nav, footer {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+}
+
+nav {
+  width: 100%;
+  justify-content: space-between;
+  gap: 0;
+  font-size: 0.95rem;
+}
+
+header {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background-color: var(--papir);
+  justify-content: space-between;
+  padding: 1rem 0;
+  border-bottom: 1px solid var(--linija);
+}
+
+.logo, .link {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.logo {
+  font-size: 2rem;
+  letter-spacing: -0.08em;
+}
+
+.link.aktivan {
+  border-bottom: 3px solid var(--akcent);
+}
+
+footer {
+  border-top: 1px solid var(--linija);
+  padding: 2rem 0;
+  font-size: 0.95rem;
+}
+
+footer span {
+  width: 100%;
+  margin-right: auto;
+}
+
+/* Naslovnica i raspored sekcija */
+.uvod, .par {
+  display: grid;
+  align-items: start;
+  grid-template-columns: 1fr;
+  gap: 1.5rem;
+}
+
+.uvod {
+  align-items: center;
+  padding-bottom: 1.5rem;
+}
+
+.uvod h1 {
+  line-height: 0.9;
+  letter-spacing: -0.075em;
+  margin: 1.7rem 0;
+}
+
+.oznaka, time {
+  color: var(--naglasak);
+  font-size: 0.85rem;
+  font-weight: bold;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+}
+
+.uloga {
+  font-size: 1.5rem;
+  font-weight: bold;
+  margin-bottom: 0.5rem;
+}
+
+.par {
+  border-top: 1px solid var(--linija);
+  padding-top: 2.5rem;
+}
+
+ol, dl {
+  margin: 0;
+  padding: 0;
+}
+
+li {
+  list-style: none;
+  border-left: 3px solid var(--akcent);
+  padding: 0.6rem 1rem;
+}
+
+strong {
+  margin-right: 0.6rem;
+}
+
+/* Tabela i blog */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+caption {
+  text-align: left;
+  margin-bottom: 1rem;
+}
+
+th, td {
+  padding: 0.5rem 0.2rem;
+  font-size: 0.9rem;
+}
+
+thead {
+  background: var(--tinta);
+  color: var(--papir);
+}
+
+tbody tr:nth-child(even) {
+  background: var(--podloga);
+}
+
+time {
+  display: block;
+  margin-bottom: 1rem;
+}
+
+dt {
+  font-weight: bold;
+}
+
+dd {
+  margin: 0 0 1rem;
+}
+
+/* Galerija i prikaz metode */
+.galerija {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 20rem), 1fr));
+  gap: 3rem 2rem;
+}
+
+.galerija img {
+  margin-bottom: 1.5rem;
+}
+
+.galerija h2 {
+  font-size: 1.65rem;
+  margin-bottom: 0.7rem;
+}
+
+.galerija .oznaka {
+  margin-bottom: 0.6rem;
+}
+
+.metoda, article:target .otvori, #provjera {
+  display: none;
+}
+
+article:target {
+  grid-column: 1 / -1;
+  background: var(--podloga);
+  padding: 1.5rem;
+}
+
+article:target img {
+  max-width: 32rem;
+}
+
+article:target .metoda, .metoda a, #provjera:target {
+  display: block;
+  margin-top: 1rem;
+}
+
+/* Kontakt, mapa i dugmad */
+fieldset {
+  min-width: 0;
+  margin: 0 0 1.5rem;
+  border: 1px solid var(--linija);
+  padding: 1rem;
+}
+
+legend, summary {
+  font-weight: bold;
+}
+
+label {
+  display: block;
+  margin-top: 0.7rem;
+}
+
+input, select, textarea, button {
+  font: inherit;
+  color: inherit;
+  background: var(--bijela);
+  border: 1px solid var(--tinta);
+  width: 100%;
+  padding: 0.6rem;
+  min-height: 44px;
+}
+
+textarea {
+  resize: vertical;
+}
+input:hover, select:hover, textarea:hover,
+input:focus, select:focus, textarea:focus {
+  background: var(--podloga);
+  border-color: var(--naglasak);
+}
+
+.dugme, button {
+  display: inline-block;
+  background: var(--akcent);
+  color: var(--tinta);
+  padding: 0.85rem 1.4rem;
+  text-decoration: none;
+  font-weight: bold;
+  cursor: pointer;
+  min-height: 44px;
+  border: 0;
+  border-radius: 0.4rem;
+}
+
+.dugme:hover, .dugme:focus, button:hover, button:focus {
+  background: var(--tinta);
+  color: var(--bijela);
+}
+
+iframe {
+  width: 100%;
+  height: 19rem;
+  border: 0;
+}
+
+.kontakt h2:nth-of-type(2) {
+  margin-top: 3rem;
+}
+
+summary {
+  padding: 1rem 0;
+  border-top: 1px solid var(--linija);
+  cursor: pointer;
+}
+
+/* Mobile-first: osnovni raspored je za telefon. */
+@media (min-width: 34rem) {
+  nav {
+    width: auto;
+    gap: 1.5rem;
+    font-size: 1rem;
+  }
+
+  footer span {
+    width: auto;
+  }
+
+  h1 {
+    font-size: 5rem;
+  }
+
+  th, td {
+    padding: 0.7rem;
+    font-size: 1rem;
+  }
+}
+
+@media (min-width: 52rem) {
+  header, nav, footer {
+    gap: 2rem;
+  }
+
+  main {
+    padding: 4rem 0;
+  }
+
+  .uvod, .par {
+    gap: 3rem;
+  }
+
+  .uvod {
+    grid-template-columns: 1fr 1.22fr;
+  }
+
+  .par {
+    grid-template-columns: 1fr 2fr;
+  }
+
+  .kontakt {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .uvod h1 {
+    font-size: 5.3rem;
+  }
+}
+
+@media (min-width: 68rem) {
+  .uvod h1 {
+    font-size: 7.5rem;
+  }
+}

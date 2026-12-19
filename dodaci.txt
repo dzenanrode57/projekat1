@@ -1,0 +1,5 @@
+Sticky header
+Vremenska linija razvoja karijere od 2026. do 2036. na početnoj stranici.
+Proširenje odabranog projekta s opisom metode i povratkom na galeriju preko :target.
+Preuzimanje oglednih podataka o putnicima u CSV formatu u detaljima prvog projekta.
+Česta pitanja s odgovorima koji se mogu otvoriti i zatvoriti na stranici za kontakt.

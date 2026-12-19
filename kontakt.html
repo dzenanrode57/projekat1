@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="bs">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kontakt | Dženan Hećo</title>
+  <link rel="stylesheet" href="stil.css">
+</head>
+<body>
+  <header>
+    <a class="logo" href="index.html" aria-label="Dženan Hećo, početna">DžH<span>.</span></a>
+    <nav aria-label="Glavna navigacija">
+      <a href="index.html" class="link">Početna</a>
+      <a href="radovi.html" class="link">Radovi</a>
+      <a href="blog.html" class="link">Blog</a>
+      <a href="kontakt.html" class="link aktivan" aria-current="page">Kontakt</a>
+    </nav>
+  </header>
+  <main>
+    <div>
+      <p class="oznaka">Sarajevo · 2036.</p>
+      <h1>Kontakt<span>.</span></h1>
+    </div>
+    <div class="par kontakt">
+      <div>
+        <h2>Radimo zajedno</h2>
+        <p>Koju odluku želiš donijeti uz pomoć podataka? Opiši mi šta već mjeriš i gdje je zapelo.</p>
+        <form action="">
+          <fieldset>
+            <legend>O tebi</legend>
+            <label for="ime">Ime (obavezno)</label>
+            <input id="ime" type="text" required>
+            <label for="email">E-pošta (obavezno)</label>
+            <input id="email" type="email" required>
+          </fieldset>
+          <fieldset>
+            <legend>O projektu</legend>
+            <label for="tema">Tema</label>
+            <select id="tema">
+              <option>Analiza podataka</option>
+              <option>Vizualizacija</option>
+              <option>Mentorstvo</option>
+            </select>
+            <label for="datum">Željeni početak</label>
+            <input id="datum" type="date">
+            <label for="poruka">Poruka (obavezno)</label>
+            <textarea id="poruka" rows="5" required></textarea>
+          </fieldset>
+          <button type="submit">Prijava</button>
+        </form>
+      </div>
+      <div>
+        <h2>Gdje se možemo sresti?</h2>
+        <p>Za razgovor uz kafu predlažem centar Sarajeva.</p>
+        <iframe loading="lazy" title="Mapa centra Sarajeva" src="https://www.openstreetmap.org/export/embed.html?bbox=18.410%2C43.851%2C18.435%2C43.865&amp;layer=mapnik"></iframe>
+        <a href="https://www.openstreetmap.org/#map=15/43.858/18.422">Otvori OpenStreetMap ↗</a>
+        <h2>Česta pitanja</h2>
+        <details>
+          <summary>U kojem formatu pripremiti podatke?</summary>
+          <p>Najlakše mi je početi s CSV tabelom i kratkim opisom svake kolone. Za prvi razgovor dovoljno je nekoliko izmišljenih redova.</p>
+        </details>
+        <details>
+          <summary>Radiš li sa studentima?</summary>
+          <p>Da. Na mentorskom susretu prolazimo kroz tvoje istraživačko pitanje i zajedno biramo prvi grafikon.</p>
+        </details>
+      </div>
+    </div>
+  </main>
+  <footer>
+    <span>© 2036 Dženan Hećo</span>
+    <a href="radovi.html">Radovi</a>
+    <a href="kontakt.html">Kontakt</a>
+  </footer>
+</body>
+</html>

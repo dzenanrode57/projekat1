@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="bs">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Radovi | Dženan Hećo</title>
+  <link rel="stylesheet" href="stil.css">
+</head>
+<body>
+  <header>
+    <a class="logo" href="index.html" aria-label="Dženan Hećo, početna">DžH<span>.</span></a>
+    <nav aria-label="Glavna navigacija">
+      <a href="index.html" class="link">Početna</a>
+      <a href="radovi.html" class="link aktivan" aria-current="page">Radovi</a>
+      <a href="blog.html" class="link">Blog</a>
+      <a href="kontakt.html" class="link">Kontakt</a>
+    </nav>
+  </header>
+  <main>
+    <div>
+      <p class="oznaka">Portfolio · 2036.</p>
+      <h1>Radovi<span>.</span></h1>
+      <p>Šest projekata iz moje zamišljene 2036. godine. Grafikoni su originalne ilustracije s oglednim podacima.</p>
+    </div>
+    <div class="galerija" id="galerija">
+      <article id="prevoz">
+        <img src="slike/prevoz.jpg" alt="Niz krivulja s jutarnjim i popodnevnim vrhom.">
+        <p class="oznaka">Projekt 01</p>
+        <h2>Sarajevo u pokretu</h2>
+        <p>Procijenio sam broj putnika po satu kako bi dispečeri lakše rasporedili dodatna vozila.</p>
+        <a class="otvori" href="#prevoz">Kako sam radio ↗</a>
+        <div class="metoda">
+          <p>Za svaki sat računao sam medijan broja putnika tokom četiri prethodna ista dana u sedmici. Praznike sam izdvojio jer tada važi drugi red vožnje.</p>
+          <a href="putnici.csv" download>Preuzmi ogledne podatke (CSV)</a>
+          <a href="#galerija">Zatvori detalje ↑</a>
+        </div>
+      </article>
+      <article id="energija">
+        <img src="slike/energija.jpg" alt="Mreža tačaka u kojoj veći zlatni krugovi označavaju visoku potrošnju.">
+        <p class="oznaka">Projekt 02</p>
+        <h2>Energija u školama</h2>
+        <p>Napravio sam pregled koji domarima pokazuje u kojim učionicama grijanje ostaje uključeno nakon nastave.</p>
+        <a class="otvori" href="#energija">Kako sam radio ↗</a>
+        <div class="metoda">
+          <p>Spojio sam satna očitanja sa školskim rasporedom. Potrošnju prazne učionice poredio sam s danima slične vanjske temperature.</p>
+      
+          <a href="#galerija">Zatvori detalje ↑</a>
+        </div>
+      </article>
+      <article id="stanovi">
+        <img src="slike/stanovi.jpg" alt="Rasute tačke oko rastuće linije cijene u odnosu na površinu.">
+        <p class="oznaka">Projekt 03</p>
+        <h2>Kvadrat po kvadrat</h2>
+        <p>Istražio sam kako se tražena cijena stana mijenja s kvadraturom i lokacijom.</p>
+        <a class="otvori" href="#stanovi">Kako sam radio ↗</a>
+        <div class="metoda">
+          <p>Nakon uklanjanja ponovljenih oglasa prilagodio sam linearnu regresiju za svako naselje. Rezultat opisuje oglašene cijene, a stvarne cijene prodaje ostaju nepoznate.</p>
+      
+          <a href="#galerija">Zatvori detalje ↑</a>
+        </div>
+      </article>
+      <article id="zrak">
+        <img src="slike/zrak.jpg" alt="Koncentrični prstenovi mjerenja s promjenjivim poluprečnikom.">
+        <p class="oznaka">Projekt 04</p>
+        <h2>Ritam zraka</h2>
+        <p>Prikazao sam kako se koncentracija sitnih čestica mijenja tokom dana u različitim dijelovima grada.</p>
+        <a class="otvori" href="#zrak">Kako sam radio ↗</a>
+        <div class="metoda">
+          <p>U kružnom prikazu ugao predstavlja sat, a svaki prsten jednu stanicu. Sate bez očitanja ostavio sam prazne.</p>
+      
+          <a href="#galerija">Zatvori detalje ↑</a>
+        </div>
+      </article>
+      <article id="prodaja">
+        <img src="slike/prodaja.jpg" alt="Tamni stubići prodaje prelaze u zlatne stubiće prognoze.">
+        <p class="oznaka">Projekt 05</p>
+        <h2>Sutra u pekari</h2>
+        <p>Za malu pekaru razvio sam prognozu jutarnje prodaje kako bi ostajalo manje viška peciva.</p>
+        <a class="otvori" href="#prodaja">Kako sam radio ↗</a>
+        <div class="metoda">
+          <p>Model koristi dan u sedmici, vrijeme i prodaju prethodnih dana. Dane kada se sve rasprodalo prije podne posebno sam označio jer je potražnja mogla biti veća.</p>
+      
+          <a href="#galerija">Zatvori detalje ↑</a>
+        </div>
+      </article>
+      <article id="tekst">
+        <img src="slike/tekst.jpg" alt="Tri grupe povezanih tačaka različitih boja.">
+        <p class="oznaka">Projekt 06</p>
+        <h2>Glas građana</h2>
+        <p>Grupisao sam anonimne prijave gradskih problema da bi službenici brže pronašli ponovljene prijave.</p>
+        <a class="otvori" href="#tekst">Kako sam radio ↗</a>
+        <div class="metoda">
+          <p>Tekst sam pretvorio u brojeve prema učestalosti riječi i povezao slične parove. Službenik pregleda prijedlog prije spajanja dvije prijave.</p>
+      
+          <a href="#galerija">Zatvori detalje ↑</a>
+        </div>
+      </article>
+    </div>
+  </main>
+  <footer>
+    <span>© 2036 Dženan Hećo</span>
+    <a href="radovi.html">Radovi</a>
+    <a href="kontakt.html">Kontakt</a>
+  </footer>
+</body>
+</html>
